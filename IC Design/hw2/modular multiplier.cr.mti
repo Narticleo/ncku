@@ -1,0 +1,42 @@
+{C:/ncku/IC Design/hw2/FA.v} {1 {vlog -work work -stats=none {C:/ncku/IC Design/hw2/FA.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module HA
+-- Compiling module FA
+
+Top level modules:
+	FA
+
+} {} {}} {C:/ncku/IC Design/hw2/Mul_Mod.v} {1 {vlog -work work -stats=none {C:/ncku/IC Design/hw2/Mul_Mod.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module HA
+-- Compiling module FA
+-- Compiling module RCA
+-- Compiling module Mul_Mod
+
+Top level modules:
+	Mul_Mod
+
+} {} {}} {C:/ncku/IC Design/hw2/HA.v} {1 {vlog -work work -stats=none {C:/ncku/IC Design/hw2/HA.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module HA
+
+Top level modules:
+	HA
+
+} {} {}} {C:/ncku/IC Design/hw2/testfixture.sv} {1 {vlog -work work -sv -stats=none {C:/ncku/IC Design/hw2/testfixture.sv}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module testfixture
+
+Top level modules:
+	testfixture
+
+} {} {}} {C:/ncku/IC Design/hw2/RCA.v} {1 {vlog -work work -stats=none {C:/ncku/IC Design/hw2/RCA.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module HA
+-- Compiling module FA
+-- Compiling module RCA
+
+Top level modules:
+	RCA
+
+} {} {}}

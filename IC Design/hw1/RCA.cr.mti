@@ -1,0 +1,48 @@
+{C:/ncku/IC Design/hw1/HA.v} {1 {vlog -work work -stats=none {C:/ncku/IC Design/hw1/HA.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module HA
+
+Top level modules:
+	HA
+
+} {} {}} {C:/ncku/IC Design/hw1/testfixture.sv} {2 {vlog -work work -sv -stats=none {C:/ncku/IC Design/hw1/testfixture.sv}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module HA
+** Warning: ** while parsing file included at C:/ncku/IC Design/hw1/testfixture.sv(5)
+** while parsing file included at ./FA.v(1)
+** at HA.v(1): (vlog-2275) Existing module 'HA' will be overwritten.
+-- Compiling module HA
+-- Compiling module FA
+** Warning: ** while parsing file included at C:/ncku/IC Design/hw1/testfixture.sv(6)
+** while parsing file included at ./RCA.v(1)
+** while parsing file included at FA.v(1)
+** at HA.v(1): (vlog-2275) Existing module 'HA' will be overwritten.
+-- Compiling module HA
+** Warning: ** while parsing file included at C:/ncku/IC Design/hw1/testfixture.sv(6)
+** while parsing file included at ./RCA.v(1)
+** at FA.v(2): (vlog-2275) Existing module 'FA' will be overwritten.
+-- Compiling module FA
+-- Compiling module RCA
+-- Compiling module testfixture
+
+Top level modules:
+	testfixture
+
+} {} {}} {C:/ncku/IC Design/hw1/RCA.v} {1 {vlog -work work -stats=none {C:/ncku/IC Design/hw1/RCA.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module HA
+-- Compiling module FA
+-- Compiling module RCA
+
+Top level modules:
+	RCA
+
+} {} {}} {C:/ncku/IC Design/hw1/FA.v} {1 {vlog -work work -stats=none {C:\ncku\IC Design\hw1\FA.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module HA
+-- Compiling module FA
+
+Top level modules:
+	FA
+
+} {} {}}

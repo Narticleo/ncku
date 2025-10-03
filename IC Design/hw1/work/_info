@@ -1,0 +1,114 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/ncku/IC Design/hw2
+vFA
+Z0 DXx6 sv_std 3 std 0 22 VYECXdT12H8WgbUP_5Y6:3
+Z1 !s110 1759374947
+!i10b 1
+!s100 DFc]=2bLiz4e[:UcVe;j10
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I6a4F<8ddmginKVJY7N3nU2
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+S1
+Z4 dC:/ncku/IC Design/hw1
+w1759299820
+8FA.v
+FFA.v
+!i122 3
+L0 2 18
+Z5 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z6 !s108 1759374947.000000
+!s107 FA.v|./RCA.v|HA.v|./FA.v|./HA.v|C:/ncku/IC Design/hw1/testfixture.sv|
+Z7 !s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/ncku/IC Design/hw1/testfixture.sv|
+!i113 1
+Z8 o-work work -sv
+Z9 tCvgOpt 0
+n@f@a
+vHA
+R0
+R1
+!i10b 1
+!s100 5;7CXWRJCnOJfc=<[2n8A2
+R2
+I=bGQQz60@g=3<bkgT6jol3
+R3
+S1
+R4
+w1759299296
+8HA.v
+FHA.v
+!i122 3
+L0 1 11
+R5
+r1
+!s85 0
+31
+R6
+Z10 !s107 FA.v|./RCA.v|HA.v|./FA.v|./HA.v|C:/ncku/IC Design/hw1/testfixture.sv|
+R7
+!i113 1
+R8
+R9
+n@h@a
+vRCA
+R0
+R1
+!i10b 1
+!s100 ^HG`1SP21bf@zL05oL=WM0
+R2
+IAzW@hE>R_28]Y:gZS0E810
+R3
+S1
+R4
+w1759300361
+8./RCA.v
+F./RCA.v
+!i122 3
+L0 2 16
+R5
+r1
+!s85 0
+31
+R6
+R10
+R7
+!i113 1
+R8
+R9
+n@r@c@a
+vtestfixture
+R0
+R1
+!i10b 1
+!s100 `GdYdDm4m7ohFl8l>6E@11
+R2
+I]CcELgk[MSR2h9ogYkYR82
+R3
+S1
+R4
+w1759298720
+8C:/ncku/IC Design/hw1/testfixture.sv
+FC:/ncku/IC Design/hw1/testfixture.sv
+!i122 3
+L0 8 126
+R5
+r1
+!s85 0
+31
+R6
+R10
+R7
+!i113 1
+R8
+R9
