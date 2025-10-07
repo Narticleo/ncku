@@ -28,23 +28,23 @@ def main():
     loss_fn, centers, widths, amplitudes = generate_circular_surface(num_bumps, min_dist, field_size)
     
     # --- Example: Single spaceship ---
-    num_spaceship = 1
-    result = {"Example": random_search(loss_fn, start_points[:num_spaceship], field_size, steps=fuel_for_movement)}
-    save_paths_to_file(result["Example"], "example_1.txt")
-    visualize(loss_fn, result, centers, widths, amplitudes, field_size, filename="optimizer_example_1.gif")
+    # num_spaceship = 1
+    # result = {"Example": random_search(loss_fn, start_points[:num_spaceship], field_size, steps=fuel_for_movement)}
+    # save_paths_to_file(result["Example"], "example_1.txt")
+    # visualize(loss_fn, result, centers, widths, amplitudes, field_size, filename="optimizer_example_1.gif")
 
-    # --- Example: Ten spaceships ---
-    num_spaceship = 10
-    result = {"Example": random_search(loss_fn, start_points[:num_spaceship], field_size, steps=fuel_for_movement)}
-    save_paths_to_file(result["Example"], "example_10.txt")
-    visualize(loss_fn, result, centers, widths, amplitudes, field_size, filename="optimizer_example_10.gif")
+    # # --- Example: Ten spaceships ---
+    # num_spaceship = 10
+    # result = {"Example": random_search(loss_fn, start_points[:num_spaceship], field_size, steps=fuel_for_movement)}
+    # save_paths_to_file(result["Example"], "example_10.txt")
+    # visualize(loss_fn, result, centers, widths, amplitudes, field_size, filename="optimizer_example_10.gif")
 
     num_spaceship = 1
     result = {"Hill Climbing": hill_climbing(loss_fn, start_points[:num_spaceship], field_size, steps=fuel_for_movement)}
     save_paths_to_file(result["Hill Climbing"], "result1.txt")
     visualize(loss_fn, result, centers, widths, amplitudes, field_size, filename="optimizer1.gif")
 
-    num_spaceship = 1
+    num_spaceship = 10
     result = {"Simulated Annealing": simulated_annealing(loss_fn, start_points[:num_spaceship], field_size, steps=fuel_for_movement)}
     save_paths_to_file(result["Simulated Annealing"], "result2.txt")
     visualize(loss_fn, result, centers, widths, amplitudes, field_size, filename="optimizer2.gif")

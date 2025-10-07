@@ -1,5 +1,14 @@
 import numpy as np
 
+def find_best_neighbor(neighbors, loss_fn):
+    best_gpa = loss_fn(neighbors[0][0], neighbors[0][1])
+    best_neighbor = neighbors[0]
+    for neighbor in neighbors:
+        gpa = loss_fn(neighbor[0], neighbor[1])
+        if gpa > best_gpa :
+            best_gpa = gpa
+            best_neighbor = neighbor
+    return best_neighbor[0], best_neighbor[1], best_gpa
 def hill_climbing(loss_fn, start_points, field_size, steps=300):
     starts = np.array(start_points, dtype=float).copy()
     paths = []
@@ -10,6 +19,8 @@ def hill_climbing(loss_fn, start_points, field_size, steps=300):
         best_x, best_y, best_gpa = x, y, current_gpa
         path = [(x, y, current_gpa, best_x, best_y, best_gpa)]
         step_size=0.2
+        dx = [0, step_size, step_size, step_size, 0, step_size*-1, step_size*-1, step_size*-1]
+        dy = [step_size, step_size, 0, step_size*-1, step_size*-1, step_size*-1, 0, step_size]
         for _ in range(steps):
             # --- Homework: Implement Hill Climbing ---------
             # Steps:
@@ -22,16 +33,12 @@ def hill_climbing(loss_fn, start_points, field_size, steps=300):
             # ------------------------------------------------
 
             # --- IMPLEMENTATION START ---
-            pass
+            x_cur, y_cur = path[-1][0], path[-1][1]
+            neighbors = []
+            for i in range(8):
+                neighbors.append([x_cur + dx[i], y_cur + dy[i]])
 
-
-
-
-
-
-
-
-
+            x, y, current_gpa = find_best_neighbor(neighbors, loss_fn)
             # --- IMPLEMENTATION END ---
 
             # ------------------------------------------------
@@ -47,6 +54,8 @@ def hill_climbing(loss_fn, start_points, field_size, steps=300):
             # ------------------------------------------------
             if current_gpa > best_gpa:
                 best_x, best_y, best_gpa = x, y, current_gpa
-            path.append((x, y, current_gpa, best_x, best_y, best_gpa))
+                path.append((x, y, current_gpa, best_x, best_y, best_gpa))
+            else :
+                break
         paths.append(path)
     return paths

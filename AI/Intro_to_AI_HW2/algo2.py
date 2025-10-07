@@ -1,4 +1,12 @@
 import numpy as np
+import random
+
+def take_new_path(current_gpa, previous_gpa, temp):
+    threshold = np.random.uniform(0, 1)
+    delta = current_gpa - previous_gpa
+    prob = 1 if delta > 0 else  np.exp(delta / temp)
+    return prob > threshold
+    
 
 def simulated_annealing(loss_fn, start_points, field_size, steps=300):
     starts = np.array(start_points, dtype=float).copy()
@@ -13,30 +21,36 @@ def simulated_annealing(loss_fn, start_points, field_size, steps=300):
         temp_decay = 0.8
         step_size = 0.2
         temp = temp_start
+        x_dir = [0, step_size, step_size, step_size, 0, step_size*-1, step_size*-1, step_size*-1]
+        y_dir = [step_size, step_size, 0, step_size*-1, step_size*-1, step_size*-1, 0, step_size]
+
         for _ in range(steps):
+
             # --- Homework algo2: Implement Simulated Annealing ------
             # Steps:
             # 1. Choose a neighbor: dx, dy ? { -step_size, 0, +step_size }
             # 2. Compute the new candidate (nx, ny) and evaluate loss_fn (next_gpa)
             # 3. Compute delta = next_gpa - current_gpa
             # 4. Accept the move if:
-            #       ¡V delta > 0   (improves solution), OR
-            #       ¡V with probability exp(delta / temp)   (explores worse solutions)
+            #       ï¿½V delta > 0   (improves solution), OR
+            #       ï¿½V with probability exp(delta / temp)   (explores worse solutions)
             # 5. Update best state if current_gpa is better than best_gpa
             # 6. Decay the temperature (temp *= decay_rate)
             # ---------------------------------------------------------
 
             # --- IMPLEMENTATION START ---
-            pass
+            dir = random.randint(0,7)
+            dx, dy = x_dir[dir], y_dir[dir]
+            previous_gpa = path[-1][2]
+            current_gpa = loss_fn(x + dx, y + dy)
 
+            forward = take_new_path(current_gpa, previous_gpa, temp)
+            if forward:
+                x, y = x + dx, y + dy
+            else :
+                current_gpa = previous_gpa
 
-
-
-
-
-
-
-
+            temp *= temp_decay
             # --- IMPLEMENTATION END ---
 
             # ------------------------------------------------
@@ -52,6 +66,7 @@ def simulated_annealing(loss_fn, start_points, field_size, steps=300):
             # ------------------------------------------------
             if current_gpa > best_gpa:
                 best_x, best_y, best_gpa = x, y, current_gpa
+
             path.append((x, y, current_gpa, best_x, best_y, best_gpa, temp))
         paths.append(path)
     return paths
